@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EPL Nationality Dashboard | Premier League Stats</title>
+    <meta name="description" content="Explore Premier League player statistics by nationality. Real data for the 2023-24 season featuring top performers from around the world.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i data-lucide="trophy"></i>
+            EPL<span>NATIONALITY</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active" id="nav-home">Home</a></li>
+                <li><a href="#nations" id="nav-nations">Nationalities</a></li>
+                <li><a href="#players" id="nav-players">Players</a></li>
+                <li><a href="#comparison" id="nav-comparison">Comparison</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="app">
+        <!-- Content will be dynamically rendered here -->
+        <div class="loading">Loading Stats...</div>
+    </main>
+
+    <footer style="background: var(--gray-800); color: var(--white); padding: 3rem 1rem; margin-top: 4rem; text-align: center;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="logo" style="justify-content: center; margin-bottom: 1rem;">
+                <i data-lucide="trophy"></i>
+                EPL<span>NATIONALITY</span>
+            </div>
+            <p style="opacity: 0.6; font-size: 0.9rem;">2023-24 Season Real Record Data</p>
+            <div style="margin-top: 2rem; display: flex; justify-content: center; gap: 1.5rem;">
+                <a href="#" style="color: white;"><i data-lucide="twitter"></i></a>
+                <a href="#" style="color: white;"><i data-lucide="instagram"></i></a>
+                <a href="#" style="color: white;"><i data-lucide="github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+    <script>
+        // Initialize icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
